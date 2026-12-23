@@ -1,6 +1,6 @@
 [Setup]
 AppName=SHINDESK VPN
-AppVersion=1.1.3
+AppVersion=1.1.4
 DefaultDirName={localappdata}\Programs\SHINDESK VPN
 UsePreviousAppDir=yes
 DefaultGroupName=SHINDESK VPN

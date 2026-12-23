@@ -1,4 +1,4 @@
-# SHINDESK VPN
+﻿# SHINDESK VPN
 
 Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** and **sing-box TUN**.
 
@@ -7,12 +7,24 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.4
+- **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
+- **Live World Map & Connected Country Card**: Shows blue pins for all available server countries, a glowing green pulse pin + connection arc on the active country, and a floating country card displaying the full country name, colorful SVG flag, server name, and live ping.
+- **Hero Country Connection Card**: Displays a large colorful SVG country flag, full country name, clickable live ping pill, and crisp Connect/Disconnect button.
+- **2-Column Dual-Card Server Grid**: Full wrapping server names (no truncation), graphic SVG country flags, country name badges, and explicit Ping & Connect buttons.
+
 ## What's New in v1.1.3
 
 - **Dual-Card Server Grid**: Servers now render in a clean 2-column card grid so many more servers fit on screen at once.
 - **Full Server Names (No Clipping)**: Improved typography and wrapping so full server names are always completely visible inside each card.
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
+
+### What's New in v1.1.4
+- **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
+- **Live World Map & Connected Country Card**: Shows blue pins for all available server countries, a glowing green pulse pin + connection arc on the active country, and a floating country card displaying the full country name, colorful SVG flag, server name, and live ping.
+- **Hero Country Connection Card**: Displays a large colorful SVG country flag, full country name, clickable live ping pill, and crisp Connect/Disconnect button.
+- **2-Column Dual-Card Server Grid**: Full wrapping server names (no truncation), graphic SVG country flags, country name badges, and explicit Ping & Connect buttons.
 
 ## Core Features
 
@@ -24,11 +36,17 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.4
+- **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
+- **Live World Map & Connected Country Card**: Shows blue pins for all available server countries, a glowing green pulse pin + connection arc on the active country, and a floating country card displaying the full country name, colorful SVG flag, server name, and live ping.
+- **Hero Country Connection Card**: Displays a large colorful SVG country flag, full country name, clickable live ping pill, and crisp Connect/Disconnect button.
+- **2-Column Dual-Card Server Grid**: Full wrapping server names (no truncation), graphic SVG country flags, country name badges, and explicit Ping & Connect buttons.
+
 ## Installation
 
 1. Download **SHINDESK_VPN_Setup.exe** from the [**Latest Release**](https://github.com/sHAHIN81SRF/shindesk-vpn/releases/latest).
 2. Run the installer (Administrator privileges are requested to cleanly close any running instance and support sing-box TUN).
-3. Existing users can update directly from inside the app via **Logs & Updates → Check Updates**.
+3. Existing users can update directly from inside the app via **Logs & Updates â†’ Check Updates**.
 
 ### Verify Checksum (1.1.3)
 
