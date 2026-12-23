@@ -7,22 +7,20 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
-## What's New in v1.1.2
+## What's New in v1.1.3
 
-- **New DownDetector (28 Services)**: Categorized, clean linear row-by-row monitor with status filters (All, Up, Slow, Down / Blocked), HTTP status codes, and latency in ms:
-  - **AI & Work**: Google, Gemini, ChatGPT, Claude, Perplexity, GitHub, Slack, Notion
-  - **Education & Meetings**: **ClassIn**, **VooV Meeting**, Zoom, Google Meet, Microsoft Teams, Skype
-  - **Social & Messaging**: Telegram, Instagram, WhatsApp, X (Twitter), Discord, Reddit, LinkedIn, TikTok
-  - **Streaming & Gaming**: YouTube, Netflix, Spotify, Twitch, Cloudflare, Steam
-- **Bug Fixes**: Fixed Clear on Manual Servers so it never deletes subscriptions, and unified lush_traffic_to_history for accurate TUN crash-recovery daily usage recording.
+- **Dual-Card Server Grid**: Servers now render in a clean 2-column card grid so many more servers fit on screen at once.
+- **Full Server Names (No Clipping)**: Improved typography and wrapping so full server names are always completely visible inside each card.
+- **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
+- **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
 ## Core Features
 
 - **Dual Engines**: **System Proxy (Xray-core)** and full-device **sing-box TUN** (instant connect, zero blackout).
 - **7 Protocols**: VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, and WireGuard.
+- **DownDetector (28 Services)**: Categorized linear rows including **ClassIn** and **VooV Meeting**, with status filters and latency (ms).
 - **Fast YouTube & Unpoisoned DNS**: **QUIC (UDP 443) blocker**, **FakeIP mode**, **DoH presets**, and remote proxy DNS routing.
-- **Advanced Routing**: **Per-App Split Tunneling** with visual Windows **Process Picker**, **Custom Domain Rules**, **URL-Test Balance**, **Chain Proxy / WARP Exit**, **Bypass Iran & LAN**, **Ad Blocker**, and **Kill Switch**.
-- **Built-in Tools**: **Per-Group Test**, **Per-Server Ping**, **Unified Smart + Add**, **Exit IP & Unlock Checker**, **Speedtest**, **DNS Leak Test**, **QR Generator & Scanner**, **7-Day Usage Chart**, **Live Logs**, **Backup Export/Import**, **Smart System Tray**, **Ctrl+Alt+V Hotkey**, **Trusted Wi-Fi Auto-Connect**, and **GitHub Auto-Updater**.
+- **Advanced Routing & Tools**: **Per-App Split Tunneling** with visual Windows **Process Picker**, **Custom Domain Rules**, **URL-Test Balance**, **Chain Proxy / WARP Exit**, **Kill Switch**, **Per-Group Test**, **Per-Server Ping**, **Unified Smart + Add**, **Exit IP & Unlock Checker**, **Speedtest**, **DNS Leak Test**, **QR Generator & Scanner**, **7-Day Usage Chart**, **Live Logs**, **Backup Export/Import**, **Smart System Tray**, **Ctrl+Alt+V Hotkey**, **Trusted Wi-Fi Auto-Connect**, and **GitHub Auto-Updater**.
 
 ---
 
@@ -32,8 +30,8 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 2. Run the installer (Administrator privileges are requested to cleanly close any running instance and support sing-box TUN).
 3. Existing users can update directly from inside the app via **Logs & Updates → Check Updates**.
 
-### Verify Checksum (1.1.2)
+### Verify Checksum (1.1.3)
 
 ```text
-eecda016d66098197091c9748f1868b3eba9ef41d15944b8539ec2b342ef2154  SHINDESK_VPN_Setup.exe
+2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
