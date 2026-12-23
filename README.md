@@ -7,6 +7,13 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.7
+- **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
+- **Auto-Update Subscriptions (On Launch + Every 6h, Open or Closed)**: Refreshes subscriptions automatically on every launch, every **6 hours** in the background while running (default), and via a silent per-user Windows Task Scheduler job (SHINDESK_VPN_SubUpdate) even when the app is closed.
+- **Human-Crafted Design & Typography**: Replaced generic gradient styles with a restrained native desktop cobalt/slate palette, **Bahnschrift** quick bar & headings, **Segoe UI** body text, and **Cascadia Mono / Consolas** tabular numbers. Default theme is now **Dark**.
+- **Cleaner, Aligned Server Rows**: Moved Gemini status badges next to ping with fixed-width alignment columns, simplified country/protocol metadata to plain text, removed the redundant header Fastest button and sidebar server count badge.
+- **Visual Group Separation & Smart Defaults**: Distinct left accent borders and header tints for **Manual Servers** vs. **Subscriptions**; empty Manual Servers starts collapsed by default and opens on the first click.
+- **Delete Confirmation Modal**: Custom in-app confirmation prompt before deleting any server, clearing manual servers, or deleting a subscription.
 ### What's New in v1.1.6
 - **30-Concurrent Batch Ping & Faster Engine**: Default batch ping concurrency increased from 10 to 30 (configurable up to 50) inside a single temporary core instance, with ping_only fast mode for per-group **Fast Server**, parallel fallback probes, and automatic upgrade for existing installs.
 - **Always-Visible Sidebar Labels**: Compact 168px sidebar showing both crisp icons and tab names (Servers, Stats & Tools, DownDetector, Routing & Split, Settings, Logs & Updates), plus labeled Theme toggle and live status/version footer.
@@ -28,6 +35,13 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
+### What's New in v1.1.7
+- **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
+- **Auto-Update Subscriptions (On Launch + Every 6h, Open or Closed)**: Refreshes subscriptions automatically on every launch, every **6 hours** in the background while running (default), and via a silent per-user Windows Task Scheduler job (SHINDESK_VPN_SubUpdate) even when the app is closed.
+- **Human-Crafted Design & Typography**: Replaced generic gradient styles with a restrained native desktop cobalt/slate palette, **Bahnschrift** quick bar & headings, **Segoe UI** body text, and **Cascadia Mono / Consolas** tabular numbers. Default theme is now **Dark**.
+- **Cleaner, Aligned Server Rows**: Moved Gemini status badges next to ping with fixed-width alignment columns, simplified country/protocol metadata to plain text, removed the redundant header Fastest button and sidebar server count badge.
+- **Visual Group Separation & Smart Defaults**: Distinct left accent borders and header tints for **Manual Servers** vs. **Subscriptions**; empty Manual Servers starts collapsed by default and opens on the first click.
+- **Delete Confirmation Modal**: Custom in-app confirmation prompt before deleting any server, clearing manual servers, or deleting a subscription.
 ### What's New in v1.1.6
 - **30-Concurrent Batch Ping & Faster Engine**: Default batch ping concurrency increased from 10 to 30 (configurable up to 50) inside a single temporary core instance, with ping_only fast mode for per-group **Fast Server**, parallel fallback probes, and automatic upgrade for existing installs.
 - **Always-Visible Sidebar Labels**: Compact 168px sidebar showing both crisp icons and tab names (Servers, Stats & Tools, DownDetector, Routing & Split, Settings, Logs & Updates), plus labeled Theme toggle and live status/version footer.
@@ -52,6 +66,13 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.7
+- **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
+- **Auto-Update Subscriptions (On Launch + Every 6h, Open or Closed)**: Refreshes subscriptions automatically on every launch, every **6 hours** in the background while running (default), and via a silent per-user Windows Task Scheduler job (SHINDESK_VPN_SubUpdate) even when the app is closed.
+- **Human-Crafted Design & Typography**: Replaced generic gradient styles with a restrained native desktop cobalt/slate palette, **Bahnschrift** quick bar & headings, **Segoe UI** body text, and **Cascadia Mono / Consolas** tabular numbers. Default theme is now **Dark**.
+- **Cleaner, Aligned Server Rows**: Moved Gemini status badges next to ping with fixed-width alignment columns, simplified country/protocol metadata to plain text, removed the redundant header Fastest button and sidebar server count badge.
+- **Visual Group Separation & Smart Defaults**: Distinct left accent borders and header tints for **Manual Servers** vs. **Subscriptions**; empty Manual Servers starts collapsed by default and opens on the first click.
+- **Delete Confirmation Modal**: Custom in-app confirmation prompt before deleting any server, clearing manual servers, or deleting a subscription.
 ### What's New in v1.1.6
 - **30-Concurrent Batch Ping & Faster Engine**: Default batch ping concurrency increased from 10 to 30 (configurable up to 50) inside a single temporary core instance, with ping_only fast mode for per-group **Fast Server**, parallel fallback probes, and automatic upgrade for existing installs.
 - **Always-Visible Sidebar Labels**: Compact 168px sidebar showing both crisp icons and tab names (Servers, Stats & Tools, DownDetector, Routing & Split, Settings, Logs & Updates), plus labeled Theme toggle and live status/version footer.
@@ -77,5 +98,6 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ```text
 2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
+
 
 
