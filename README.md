@@ -7,13 +7,13 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
-## What's New in v1.1.0
+## What's New in v1.1.1
 
-- **Redesigned 2-Column Desktop UI**: Mature sidebar layout (Servers, Stats & Tools, Routing & Split, Settings, Logs & Updates), crisp monochrome SVG icons, live mini sparkline, Ctrl+K quick search, and full Dark & Light themes.
-- **Explicit Per-Row Connect Button + Right-Click Context Menu**: Click Connect directly on any server (clicking/double-clicking the row never triggers accidental connects), and right-click or click ⋯ for Test, QR & Note, Set as Chain Exit, Star, Copy Link, or Delete.
-- **Single-Core Batch Tester**: Tests up to 10 servers concurrently inside a single core process (**3–5× faster** with half the CPU/disk overhead).
-- **Idle RAM Trimming & Eco Adaptive Polling**: Automatically trims working-set memory when minimized to System Tray and adapts polling cadence when idle.
-- **Smaller Ultra-Compressed Installer**: Compressed with LZMA2/ultra64 (29.9 MB).
+- **Per-Group Test Button**: Each subscription (and Manual Servers) now has its own independent Test button next to Update / Edit / Delete so testing never runs across all subscriptions at once.
+- **Per-Server Ping Button**: Dedicated Ping button right beside Connect on every server row for instant single-server latency checks.
+- **Unified Smart + Add Button**: Replaces separate + Server and + Sub buttons with a single smart modal (and smart Paste) that automatically detects Subscription URLs vs. Server Configs / Base64.
+- **Hardened Check IP & Services**: 3-tier Exit IP fallback (ipwho.is → ipinfo.io → Cloudflare trace), improved ChatGPT / Claude detection via cdn-cgi/trace, and accurate Gemini 429 / Timeout badges.
+- **UI Rendering Optimizations**: Added CSS layout containment, lighter hover transitions, and debounced search input while keeping the clean 2-column v1.1.0 desktop design.
 
 ## Core Features
 
@@ -21,18 +21,18 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **7 Protocols**: VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, and WireGuard.
 - **Fast YouTube & Unpoisoned DNS**: **QUIC (UDP 443) blocker**, **FakeIP mode**, **DoH presets**, and remote proxy DNS routing.
 - **Advanced Routing**: **Per-App Split Tunneling** with visual Windows **Process Picker**, **Custom Domain Rules**, **URL-Test Balance**, **Chain Proxy / WARP Exit**, **Bypass Iran & LAN**, **Ad Blocker**, and **Kill Switch**.
-- **Built-in Tools**: Unified **Ping + Gemini** tester, **Exit IP & Unlock Checker** (Gemini, ChatGPT, Claude, YouTube, Netflix), **Speedtest**, **DNS Leak Test**, **QR Generator & Image Scanner**, **7-Day Usage Chart**, **Live Logs**, **Backup Export/Import**, **Smart System Tray**, **Ctrl+Alt+V Hotkey**, **Trusted Wi-Fi Auto-Connect**, and **GitHub Auto-Updater**.
+- **Built-in Tools**: **Exit IP & Unlock Checker** (Gemini, ChatGPT, Claude, YouTube, Netflix), **Speedtest**, **DNS Leak Test**, **QR Generator & Image Scanner**, **7-Day Usage Chart**, **Live Logs**, **Backup Export/Import**, **Smart System Tray**, **Ctrl+Alt+V Hotkey**, **Trusted Wi-Fi Auto-Connect**, and **GitHub Auto-Updater**.
 
 ---
 
 ## Installation
 
 1. Download **SHINDESK_VPN_Setup.exe** from the [**Latest Release**](https://github.com/sHAHIN81SRF/shindesk-vpn/releases/latest).
-2. Run the installer (Administrator privileges are requested for sing-box TUN).
-3. Existing 1.0.0 users can update directly from inside the app via **Logs & Updates → Check Updates**.
+2. Run the installer (Administrator privileges are requested to cleanly close any running instance and support sing-box TUN).
+3. Existing 1.0.0 / 1.1.0 users can update directly from inside the app via **Logs & Updates → Check Updates**.
 
-### Verify Checksum (1.1.0)
+### Verify Checksum (1.1.1)
 
 ```text
-db48500b7c3b79de1fdf64d20811ff7d400adbf7f7fca0c9021c96ba5f225e8c  SHINDESK_VPN_Setup.exe
+6df663c6b9585e8f8196e813b85a62f57b1432f942e0678593cf57c30915ca8c  SHINDESK_VPN_Setup.exe
 ```
