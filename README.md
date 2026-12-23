@@ -7,6 +7,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.5
+- **Compact Carbon 3A UI**: Refined native Windows desktop proportions — slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
+- **Per-Group Fast Server**: Dedicated **Fast Server** card pinned at the top of **Manual Servers** and at the top of **every Subscription**. Clicking it pings all servers in that group and automatically connects to the lowest-latency server.
 ### What's New in v1.1.4
 - **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
 - **Live World Map & Connected Country Card**: Shows blue pins for all available server countries, a glowing green pulse pin + connection arc on the active country, and a floating country card displaying the full country name, colorful SVG flag, server name, and live ping.
@@ -20,6 +23,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
+### What's New in v1.1.5
+- **Compact Carbon 3A UI**: Refined native Windows desktop proportions — slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
+- **Per-Group Fast Server**: Dedicated **Fast Server** card pinned at the top of **Manual Servers** and at the top of **every Subscription**. Clicking it pings all servers in that group and automatically connects to the lowest-latency server.
 ### What's New in v1.1.4
 - **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
 - **Live World Map & Connected Country Card**: Shows blue pins for all available server countries, a glowing green pulse pin + connection arc on the active country, and a floating country card displaying the full country name, colorful SVG flag, server name, and live ping.
@@ -36,6 +42,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.5
+- **Compact Carbon 3A UI**: Refined native Windows desktop proportions — slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
+- **Per-Group Fast Server**: Dedicated **Fast Server** card pinned at the top of **Manual Servers** and at the top of **every Subscription**. Clicking it pings all servers in that group and automatically connects to the lowest-latency server.
 ### What's New in v1.1.4
 - **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
 - **Live World Map & Connected Country Card**: Shows blue pins for all available server countries, a glowing green pulse pin + connection arc on the active country, and a floating country card displaying the full country name, colorful SVG flag, server name, and live ping.
@@ -53,3 +62,4 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ```text
 2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
+
