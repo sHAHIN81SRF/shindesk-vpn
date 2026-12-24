@@ -7,6 +7,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.2.2
+- **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
+- **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
 ### What's New in v1.2.1
 - **Fixed Dark-Panel Contrast in Light Theme**: Fixed unreadable dark text inside the **System Proxy / sing-box TUN** mode cards and bottom country dock inside the dark right-hand status panel.
 - **Clean Happ-Style Server Rows & Quota Bar**: Single-line readable server rows with generous spacing, hidden empty placeholders, and a sleek single-row subscription quota bar displaying usage inside the bar with expiry date beside it.
@@ -50,6 +53,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
+### What's New in v1.2.2
+- **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
+- **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
 ### What's New in v1.2.1
 - **Fixed Dark-Panel Contrast in Light Theme**: Fixed unreadable dark text inside the **System Proxy / sing-box TUN** mode cards and bottom country dock inside the dark right-hand status panel.
 - **Clean Happ-Style Server Rows & Quota Bar**: Single-line readable server rows with generous spacing, hidden empty placeholders, and a sleek single-row subscription quota bar displaying usage inside the bar with expiry date beside it.
@@ -96,6 +102,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.2.2
+- **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
+- **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
 ### What's New in v1.2.1
 - **Fixed Dark-Panel Contrast in Light Theme**: Fixed unreadable dark text inside the **System Proxy / sing-box TUN** mode cards and bottom country dock inside the dark right-hand status panel.
 - **Clean Happ-Style Server Rows & Quota Bar**: Single-line readable server rows with generous spacing, hidden empty placeholders, and a sleek single-row subscription quota bar displaying usage inside the bar with expiry date beside it.
@@ -143,6 +152,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ```text
 2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
+
 
 
 
