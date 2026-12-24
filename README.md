@@ -7,6 +7,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.8
+- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) — works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
+- **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
 ### What's New in v1.1.7
 - **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
 - **Auto-Update Subscriptions (On Launch + Every 6h, Open or Closed)**: Refreshes subscriptions automatically on every launch, every **6 hours** in the background while running (default), and via a silent per-user Windows Task Scheduler job (SHINDESK_VPN_SubUpdate) even when the app is closed.
@@ -35,6 +38,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
+### What's New in v1.1.8
+- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) — works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
+- **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
 ### What's New in v1.1.7
 - **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
 - **Auto-Update Subscriptions (On Launch + Every 6h, Open or Closed)**: Refreshes subscriptions automatically on every launch, every **6 hours** in the background while running (default), and via a silent per-user Windows Task Scheduler job (SHINDESK_VPN_SubUpdate) even when the app is closed.
@@ -66,6 +72,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.8
+- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) — works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
+- **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
 ### What's New in v1.1.7
 - **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
 - **Auto-Update Subscriptions (On Launch + Every 6h, Open or Closed)**: Refreshes subscriptions automatically on every launch, every **6 hours** in the background while running (default), and via a silent per-user Windows Task Scheduler job (SHINDESK_VPN_SubUpdate) even when the app is closed.
@@ -98,6 +107,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ```text
 2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
+
 
 
 
