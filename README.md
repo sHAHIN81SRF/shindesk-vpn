@@ -7,6 +7,12 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.2.3
+- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760×500 minimum).
+- **Neutral Obsidian & Warm Silver Palette**: Replaced teal/blue accents inside the right status panel and tray popup with a sleek, neutral obsidian/silver theme.
+- **Full IPv6 Address Support**: Auto-expands and cleanly wraps long IPv6 addresses so they are never clipped or pushed outside the card.
+- **Global Ctrl+V Smart Paste**: Pressing Ctrl+V anywhere in the app (outside text inputs) validates and auto-imports copied server configs or subscription URLs.
+- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6× lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
 ### What's New in v1.2.2
 - **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
 - **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
@@ -53,6 +59,12 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
+### What's New in v1.2.3
+- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760×500 minimum).
+- **Neutral Obsidian & Warm Silver Palette**: Replaced teal/blue accents inside the right status panel and tray popup with a sleek, neutral obsidian/silver theme.
+- **Full IPv6 Address Support**: Auto-expands and cleanly wraps long IPv6 addresses so they are never clipped or pushed outside the card.
+- **Global Ctrl+V Smart Paste**: Pressing Ctrl+V anywhere in the app (outside text inputs) validates and auto-imports copied server configs or subscription URLs.
+- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6× lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
 ### What's New in v1.2.2
 - **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
 - **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
@@ -102,6 +114,12 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.2.3
+- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760×500 minimum).
+- **Neutral Obsidian & Warm Silver Palette**: Replaced teal/blue accents inside the right status panel and tray popup with a sleek, neutral obsidian/silver theme.
+- **Full IPv6 Address Support**: Auto-expands and cleanly wraps long IPv6 addresses so they are never clipped or pushed outside the card.
+- **Global Ctrl+V Smart Paste**: Pressing Ctrl+V anywhere in the app (outside text inputs) validates and auto-imports copied server configs or subscription URLs.
+- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6× lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
 ### What's New in v1.2.2
 - **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
 - **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
@@ -152,6 +170,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ```text
 2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
+
 
 
 
