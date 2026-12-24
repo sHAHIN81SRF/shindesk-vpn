@@ -7,6 +7,10 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.2.1
+- **Fixed Dark-Panel Contrast in Light Theme**: Fixed unreadable dark text inside the **System Proxy / sing-box TUN** mode cards and bottom country dock inside the dark right-hand status panel.
+- **Clean Happ-Style Server Rows & Quota Bar**: Single-line readable server rows with generous spacing, hidden empty placeholders, and a sleek single-row subscription quota bar displaying usage inside the bar with expiry date beside it.
+- **Auto-Detected Country Flags & Clean Globe Icon**: Automatically displays colorful SVG country flags from server flag emojis or names (e.g., Germany, Finland, USA, UK, Netherlands, Turkey, Iran) and replaces the black GL fallback box with a clean globe icon.
 ### What's New in v1.2.0
 - **Redesigned Right Status Panel**: Floating rounded dark status card with bold **Connect to stay safe / Connected and protected** headline, squircle power badge with concentric rings, live **Exit IP & Location** readout fetched automatically on connect, **Auto connect** & **Connection** info grid, **System Proxy / sing-box TUN** cards, live speed sparkline, country card, and **Quick-connect / Disconnect** button.
 - **Native Rounded Tray Popup**: Enabled Windows 11 hardware-rounded window corners (DWMWCP_ROUND) on the right-click system tray popup.
@@ -46,6 +50,10 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
+### What's New in v1.2.1
+- **Fixed Dark-Panel Contrast in Light Theme**: Fixed unreadable dark text inside the **System Proxy / sing-box TUN** mode cards and bottom country dock inside the dark right-hand status panel.
+- **Clean Happ-Style Server Rows & Quota Bar**: Single-line readable server rows with generous spacing, hidden empty placeholders, and a sleek single-row subscription quota bar displaying usage inside the bar with expiry date beside it.
+- **Auto-Detected Country Flags & Clean Globe Icon**: Automatically displays colorful SVG country flags from server flag emojis or names (e.g., Germany, Finland, USA, UK, Netherlands, Turkey, Iran) and replaces the black GL fallback box with a clean globe icon.
 ### What's New in v1.2.0
 - **Redesigned Right Status Panel**: Floating rounded dark status card with bold **Connect to stay safe / Connected and protected** headline, squircle power badge with concentric rings, live **Exit IP & Location** readout fetched automatically on connect, **Auto connect** & **Connection** info grid, **System Proxy / sing-box TUN** cards, live speed sparkline, country card, and **Quick-connect / Disconnect** button.
 - **Native Rounded Tray Popup**: Enabled Windows 11 hardware-rounded window corners (DWMWCP_ROUND) on the right-click system tray popup.
@@ -88,6 +96,10 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.2.1
+- **Fixed Dark-Panel Contrast in Light Theme**: Fixed unreadable dark text inside the **System Proxy / sing-box TUN** mode cards and bottom country dock inside the dark right-hand status panel.
+- **Clean Happ-Style Server Rows & Quota Bar**: Single-line readable server rows with generous spacing, hidden empty placeholders, and a sleek single-row subscription quota bar displaying usage inside the bar with expiry date beside it.
+- **Auto-Detected Country Flags & Clean Globe Icon**: Automatically displays colorful SVG country flags from server flag emojis or names (e.g., Germany, Finland, USA, UK, Netherlands, Turkey, Iran) and replaces the black GL fallback box with a clean globe icon.
 ### What's New in v1.2.0
 - **Redesigned Right Status Panel**: Floating rounded dark status card with bold **Connect to stay safe / Connected and protected** headline, squircle power badge with concentric rings, live **Exit IP & Location** readout fetched automatically on connect, **Auto connect** & **Connection** info grid, **System Proxy / sing-box TUN** cards, live speed sparkline, country card, and **Quick-connect / Disconnect** button.
 - **Native Rounded Tray Popup**: Enabled Windows 11 hardware-rounded window corners (DWMWCP_ROUND) on the right-click system tray popup.
@@ -131,6 +143,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ```text
 2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
+
 
 
 
