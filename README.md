@@ -7,6 +7,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.9
+- **Graphic System Tray Flyout Popup (Right-Click)**: Replaced the native text menu with a modern frameless dark popup card featuring location & status readout, colorful SVG country flag, **Quick-connect / Disconnect** button, **Recently used** (last 3 servers with **Clear list**), **System Proxy / sing-box TUN** toggle, expand button, and **Quit SHINDESK VPN**.
+- **Dynamic Tray Icon Colors**: Neutral **gray** when disconnected and vivid **red** when connected for instant taskbar visibility.
 ### What's New in v1.1.8
 - **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) — works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
 - **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
@@ -38,6 +41,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphical SVG Country Flags**: Crisp inline SVG flags for popular countries (DE, NL, FR, IT, FI, SE, GB, US, CA, TR, JP, CH, PL, AT, RU, SG, IR, AE, ES, RO).
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
+### What's New in v1.1.9
+- **Graphic System Tray Flyout Popup (Right-Click)**: Replaced the native text menu with a modern frameless dark popup card featuring location & status readout, colorful SVG country flag, **Quick-connect / Disconnect** button, **Recently used** (last 3 servers with **Clear list**), **System Proxy / sing-box TUN** toggle, expand button, and **Quit SHINDESK VPN**.
+- **Dynamic Tray Icon Colors**: Neutral **gray** when disconnected and vivid **red** when connected for instant taskbar visibility.
 ### What's New in v1.1.8
 - **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) — works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
 - **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
@@ -72,6 +78,9 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.1.9
+- **Graphic System Tray Flyout Popup (Right-Click)**: Replaced the native text menu with a modern frameless dark popup card featuring location & status readout, colorful SVG country flag, **Quick-connect / Disconnect** button, **Recently used** (last 3 servers with **Clear list**), **System Proxy / sing-box TUN** toggle, expand button, and **Quit SHINDESK VPN**.
+- **Dynamic Tray Icon Colors**: Neutral **gray** when disconnected and vivid **red** when connected for instant taskbar visibility.
 ### What's New in v1.1.8
 - **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) — works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
 - **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
@@ -107,6 +116,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ```text
 2e87956ac5b1d31ab8ade4c42370ed4edb2480fa104347b2a9f7a05a635635ff  SHINDESK_VPN_Setup.exe
 ```
+
 
 
 
