@@ -7,6 +7,11 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.3.5
+- **Frameless Windows 11 UI & Tabbed Settings**: Custom rounded frameless titlebar, 4-tab Settings (General, Network & DNS, Advanced, Appearance) with live search, graphic engine cards, reconnect badges, glass floating save bar, and **Crimson Red** default accent color.
+- **Home Page & Tray Rebuild**: Clean compact server rows with graphical signal bars, 2-column Grid/List toggle, auto Country filter chips, ! button to open subscription links in browser, Homa Persian font for Persian server names, and a rebuilt 4-engine Tray flyout popup.
+- **249 World Country Flags & Locked Entry-IP GeoIP**: Instant Happ-style entry-IP GeoIP flag detection (preserving Iran tunnel flags during ping) with vector SVG flags for all 249 ISO countries.
+- **Rust Performance & v2rayN/Happ Features**: WebView2 low-memory tray sleep, GOMEMLIMIT/GOGC tuning, 10s physical route cache, Clash YAML subscription parser, Edit Server modal, Export Healthy Servers, in-app 	un2proxy/	un2socks updaters, plus TUN Stack, Default uTLS Fingerprint, llowInsecure, and Subscription User-Agent.
 ### What's New in v1.3.0
 - **tun2proxy (Rust) TUN Mode**: Added bundled **tun2proxy 0.8.10** running directly on top of **Xray-core** for lightweight Rust-based TUN forwarding with full Xray protocol compatibility (XTLS-Vision, XHTTP, Fragment).
 - **tun2socks (Go) TUN Mode**: Added bundled **tun2socks 2.7.0** (the proven gVisor TUN engine used by v2rayN) running directly on top of **Xray-core**, replacing Mihomo for much smaller size (~32 MB installer) and zero DNS deadlock issues.
@@ -14,17 +19,17 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ### What's New in v1.2.5
 - **Floating Rounded Right Panel**: Added spacing around the right status panel with all four corners rounded (26px) and a soft drop shadow.
 - **Real-Time Streaming Ping with Spinners**: Starting a batch ping now shows a spinning circular loader on every tested server simultaneously and streams each server's latency/status live the instant it finishes (no waiting for the whole batch).
-- **Subscription Tabs Bar**: Replaced the long vertical stack of subscriptions with a sleek horizontal One UI pill selector bar at the topÃ¢â‚¬â€click any subscription tab (or **Manual**) to view only its servers.
+- **Subscription Tabs Bar**: Replaced the long vertical stack of subscriptions with a sleek horizontal One UI pill selector bar at the topÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âclick any subscription tab (or **Manual**) to view only its servers.
 ### What's New in v1.2.4
-- **MuseAI Check**: Added MuseAI (https://museai.pro/) availability check to both **Stats & Tools ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Check IP & Services** (museai) and **DownDetector** (now monitoring **29 services**).
-- **One UI Rounded Redesign**: Refreshed the entire desktop interface with a modern rounded **One UI** aestheticÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âsquircle cards (22px), pill buttons/inputs/search/filters (999px), OLED-friendly dark mode, airy light mode, and a refined rounded neutral right status panel.
+- **MuseAI Check**: Added MuseAI (https://museai.pro/) availability check to both **Stats & Tools ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Check IP & Services** (museai) and **DownDetector** (now monitoring **29 services**).
+- **One UI Rounded Redesign**: Refreshed the entire desktop interface with a modern rounded **One UI** aestheticÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âsquircle cards (22px), pill buttons/inputs/search/filters (999px), OLED-friendly dark mode, airy light mode, and a refined rounded neutral right status panel.
 - **Version Bump**: Updated app and installer metadata to 1.2.4.
 ### What's New in v1.2.3
-- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760ÃƒÆ’Ã¢â‚¬â€500 minimum).
+- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â500 minimum).
 - **Neutral Obsidian & Warm Silver Palette**: Replaced teal/blue accents inside the right status panel and tray popup with a sleek, neutral obsidian/silver theme.
 - **Full IPv6 Address Support**: Auto-expands and cleanly wraps long IPv6 addresses so they are never clipped or pushed outside the card.
 - **Global Ctrl+V Smart Paste**: Pressing Ctrl+V anywhere in the app (outside text inputs) validates and auto-imports copied server configs or subscription URLs.
-- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6ÃƒÆ’Ã¢â‚¬â€ lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
+- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
 ### What's New in v1.2.2
 - **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
 - **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
@@ -41,7 +46,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphic System Tray Flyout Popup (Right-Click)**: Replaced the native text menu with a modern frameless dark popup card featuring location & status readout, colorful SVG country flag, **Quick-connect / Disconnect** button, **Recently used** (last 3 servers with **Clear list**), **System Proxy / sing-box TUN** toggle, expand button, and **Quit SHINDESK VPN**.
 - **Dynamic Tray Icon Colors**: Neutral **gray** when disconnected and vivid **red** when connected for instant taskbar visibility.
 ### What's New in v1.1.8
-- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
+- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
 - **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
 ### What's New in v1.1.7
 - **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
@@ -56,7 +61,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphic Full-Width Subscription Quota Panel**: Dedicated data usage bar below each subscription header showing used/total/remaining data, color-coded percentage badge, expiry date chip, and smooth gradient progress bar.
 - **Prominent Graphic Mode Cards**: Bold side-by-side **System Proxy** and **sing-box TUN** cards with rounded icon badges, subtitles, active glow border, and status indicator dots.
 ### What's New in v1.1.5
-- **Compact Carbon 3A UI**: Refined native Windows desktop proportions ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
+- **Compact Carbon 3A UI**: Refined native Windows desktop proportions ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
 - **Per-Group Fast Server**: Dedicated **Fast Server** card pinned at the top of **Manual Servers** and at the top of **every Subscription**. Clicking it pings all servers in that group and automatically connects to the lowest-latency server.
 ### What's New in v1.1.4
 - **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
@@ -72,11 +77,11 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Horizon-Inspired Top Controls**: Kept the **Fastest Server** quick card (removed the extra Gemini card) and added **two separate side-by-side Engine Mode cards** (System Proxy | sing-box TUN).
 
 ### What's New in v1.2.3
-- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760ÃƒÆ’Ã¢â‚¬â€500 minimum).
+- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â500 minimum).
 - **Neutral Obsidian & Warm Silver Palette**: Replaced teal/blue accents inside the right status panel and tray popup with a sleek, neutral obsidian/silver theme.
 - **Full IPv6 Address Support**: Auto-expands and cleanly wraps long IPv6 addresses so they are never clipped or pushed outside the card.
 - **Global Ctrl+V Smart Paste**: Pressing Ctrl+V anywhere in the app (outside text inputs) validates and auto-imports copied server configs or subscription URLs.
-- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6ÃƒÆ’Ã¢â‚¬â€ lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
+- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
 ### What's New in v1.2.2
 - **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
 - **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
@@ -93,7 +98,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphic System Tray Flyout Popup (Right-Click)**: Replaced the native text menu with a modern frameless dark popup card featuring location & status readout, colorful SVG country flag, **Quick-connect / Disconnect** button, **Recently used** (last 3 servers with **Clear list**), **System Proxy / sing-box TUN** toggle, expand button, and **Quit SHINDESK VPN**.
 - **Dynamic Tray Icon Colors**: Neutral **gray** when disconnected and vivid **red** when connected for instant taskbar visibility.
 ### What's New in v1.1.8
-- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
+- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
 - **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
 ### What's New in v1.1.7
 - **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
@@ -108,7 +113,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphic Full-Width Subscription Quota Panel**: Dedicated data usage bar below each subscription header showing used/total/remaining data, color-coded percentage badge, expiry date chip, and smooth gradient progress bar.
 - **Prominent Graphic Mode Cards**: Bold side-by-side **System Proxy** and **sing-box TUN** cards with rounded icon badges, subtitles, active glow border, and status indicator dots.
 ### What's New in v1.1.5
-- **Compact Carbon 3A UI**: Refined native Windows desktop proportions ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
+- **Compact Carbon 3A UI**: Refined native Windows desktop proportions ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
 - **Per-Group Fast Server**: Dedicated **Fast Server** card pinned at the top of **Manual Servers** and at the top of **every Subscription**. Clicking it pings all servers in that group and automatically connects to the lowest-latency server.
 ### What's New in v1.1.4
 - **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
@@ -127,11 +132,11 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 ---
 
 ### What's New in v1.2.3
-- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760ÃƒÆ’Ã¢â‚¬â€500 minimum).
+- **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â500 minimum).
 - **Neutral Obsidian & Warm Silver Palette**: Replaced teal/blue accents inside the right status panel and tray popup with a sleek, neutral obsidian/silver theme.
 - **Full IPv6 Address Support**: Auto-expands and cleanly wraps long IPv6 addresses so they are never clipped or pushed outside the card.
 - **Global Ctrl+V Smart Paste**: Pressing Ctrl+V anywhere in the app (outside text inputs) validates and auto-imports copied server configs or subscription URLs.
-- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6ÃƒÆ’Ã¢â‚¬â€ lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
+- **Full Foundation Audit Fixes**: Fixed vertical overflow when top banners are visible, preserved subscription usage data if a provider omits headers on refresh, made /api/system/ip auto-route through active VPN (6ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â lighter exit-IP check with ipinfo.io fallback), added country flag auto-detection to the tray popup, and refreshed offline IP on window focus.
 ### What's New in v1.2.2
 - **Full-Bleed Edge-to-Edge Country Flags**: Added preserveAspectRatio="xMidYMid slice" to SVG country flags in both the main app and tray popup so every flag fills its entire frame cleanly with no empty borders.
 - **Always-On IP & Location Readout**: Added /api/system/ip so the right status panel displays your real current **IP Address** and **Location** even when disconnected, and switches to your VPN exit IP as soon as you connect.
@@ -148,7 +153,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphic System Tray Flyout Popup (Right-Click)**: Replaced the native text menu with a modern frameless dark popup card featuring location & status readout, colorful SVG country flag, **Quick-connect / Disconnect** button, **Recently used** (last 3 servers with **Clear list**), **System Proxy / sing-box TUN** toggle, expand button, and **Quit SHINDESK VPN**.
 - **Dynamic Tray Icon Colors**: Neutral **gray** when disconnected and vivid **red** when connected for instant taskbar visibility.
 ### What's New in v1.1.8
-- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
+- **Fixed WireGuard / Cloudflare WARP on sing-box 1.14+**: Migrated WireGuard config generation from deprecated outbounds to the sing-box 1.14 **endpoints** schema (ddress, private_key, peers, eserved, llowed_ips) ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â works cleanly both standalone and as a **Chain Proxy / WARP Exit Server**.
 - **Fixed WebSocket Early Data (?ed=2048) on sing-box**: Automatically extracts ed= from ws paths and emits max_early_data + early_data_header_name: "Sec-WebSocket-Protocol" for reliable Cloudflare Worker & VLESS-WS connections.
 ### What's New in v1.1.7
 - **Bundled Xray-core v26.12.22**: Updated the built-in Xray engine from 26.11.9 to the latest 26.12.22 out of the box (no manual core update needed).
@@ -163,7 +168,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 - **Graphic Full-Width Subscription Quota Panel**: Dedicated data usage bar below each subscription header showing used/total/remaining data, color-coded percentage badge, expiry date chip, and smooth gradient progress bar.
 - **Prominent Graphic Mode Cards**: Bold side-by-side **System Proxy** and **sing-box TUN** cards with rounded icon badges, subtitles, active glow border, and status indicator dots.
 ### What's New in v1.1.5
-- **Compact Carbon 3A UI**: Refined native Windows desktop proportions ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
+- **Compact Carbon 3A UI**: Refined native Windows desktop proportions ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â slim 48px icon rail, high-density single-column server rows with circular SVG country flags, matte carbon right-hand power dial, segmented System Proxy | sing-box TUN switcher, and compact bottom country/telemetry dock.
 - **Per-Group Fast Server**: Dedicated **Fast Server** card pinned at the top of **Manual Servers** and at the top of **every Subscription**. Clicking it pings all servers in that group and automatically connects to the lowest-latency server.
 ### What's New in v1.1.4
 - **True Horizon 3-Pane UI**: Far-left slim icon rail, middle control & dual-card server panel, and right-hand **Live Interactive World Map**.
@@ -175,7 +180,7 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 1. Download **SHINDESK_VPN_Setup.exe** from the [**Latest Release**](https://github.com/sHAHIN81SRF/shindesk-vpn/releases/latest).
 2. Run the installer (Administrator privileges are requested to cleanly close any running instance and support sing-box TUN).
-3. Existing users can update directly from inside the app via **Logs & Updates ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Check Updates**.
+3. Existing users can update directly from inside the app via **Logs & Updates ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ Check Updates**.
 
 ### Verify Checksum (1.1.3)
 
