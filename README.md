@@ -1,4 +1,4 @@
-﻿# SHINDESK VPN
+# SHINDESK VPN
 
 Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** and **sing-box TUN**.
 
@@ -7,6 +7,10 @@ Fast, lightweight, native Windows desktop VPN client powered by **Xray-core** an
 
 ---
 
+### What's New in v1.2.4
+- **MuseAI Check**: Added MuseAI (https://museai.pro/) availability check to both **Stats & Tools → Check IP & Services** (museai) and **DownDetector** (now monitoring **29 services**).
+- **One UI Rounded Redesign**: Refreshed the entire desktop interface with a modern rounded **One UI** aesthetic—squircle cards (22px), pill buttons/inputs/search/filters (999px), OLED-friendly dark mode, airy light mode, and a refined rounded neutral right status panel.
+- **Version Bump**: Updated app and installer metadata to 1.2.4.
 ### What's New in v1.2.3
 - **Flush, Always-Visible Right Status Panel**: Anchored the dark right panel flush to the right, top, and bottom window edges with a crisp seam next to the server list. Removed narrow-window stacking so it always remains visible and smoothly scales down when resizing (760×500 minimum).
 - **Neutral Obsidian & Warm Silver Palette**: Replaced teal/blue accents inside the right status panel and tray popup with a sleek, neutral obsidian/silver theme.
