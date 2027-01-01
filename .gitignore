@@ -1,0 +1,8 @@
+/target/
+/dist/
+/dist_bundle/
+core/
+*.log
+*.tmp
+config.json
+data/

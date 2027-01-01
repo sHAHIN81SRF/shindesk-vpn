@@ -1,6 +1,7 @@
 [Setup]
 AppName=SHINDESK VPN
-AppVersion=1.3.7
+AppId=SHINDESK VPN
+AppVersion=1.5.1
 DefaultDirName={localappdata}\Programs\SHINDESK VPN
 UsePreviousAppDir=yes
 DefaultGroupName=SHINDESK VPN
@@ -16,25 +17,24 @@ CloseApplications=force
 RestartApplications=no
 
 [Files]
-Source: "target\release\ProxyDesk.exe"; DestDir: "{app}"; Flags: ignoreversion restartreplace
-Source: "target\release\WebView2Loader.dll"; DestDir: "{app}"; Flags: ignoreversion restartreplace
+Source: "dist_bundle\ProxyDesk.exe"; DestDir: "{app}"; Flags: ignoreversion restartreplace
+Source: "dist_bundle\WebView2Loader.dll"; DestDir: "{app}"; Flags: ignoreversion restartreplace
 Source: "assets\icon.ico"; DestDir: "{app}"; Flags: ignoreversion
-Source: "target\release\core\*"; DestDir: "{app}\core"; Flags: ignoreversion restartreplace recursesubdirs createallsubdirs skipifsourcedoesntexist
-Source: "target\release\xray.exe"; DestDir: "{app}\core"; Flags: ignoreversion restartreplace skipifsourcedoesntexist
+Source: "dist_bundle\core\*"; DestDir: "{app}\core"; Flags: ignoreversion restartreplace recursesubdirs createallsubdirs skipifsourcedoesntexist
 
 [Icons]
 Name: "{group}\SHINDESK VPN"; Filename: "{app}\ProxyDesk.exe"; IconFilename: "{app}\ProxyDesk.exe"
 Name: "{autodesktop}\SHINDESK VPN"; Filename: "{app}\ProxyDesk.exe"; IconFilename: "{app}\ProxyDesk.exe"
 
 [Run]
-Filename: "{app}\ProxyDesk.exe"; Description: "Launch SHINDESK VPN"; Flags: nowait postinstall shellexec
+Filename: "{app}\ProxyDesk.exe"; Description: "Launch SHINDESK VPN"; Flags: nowait postinstall shellexec runasoriginaluser
 
 [Code]
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 var
   ResultCode: Integer;
 begin
-  Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM ProxyDesk.exe /IM pd-core.exe /IM pd-singbox.exe /IM pd-tun.exe', '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
+  Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM ProxyDesk.exe /IM pd-core.exe /IM pd-tun2proxy.exe /IM pd-tun2socks.exe /IM pd-tun.exe', '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
   Sleep(400);
   Result := '';
 end;
